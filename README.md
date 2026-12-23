@@ -61,6 +61,27 @@ A lightweight web-based novel reading application built with Python Flask.
 
 ---
 
+## 📊 GitHub Performance
+
+<div align="center">
+
+  <img src="https://github-readme-stats.vercel.app/api?username=arfoxcode&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=8B5CF6&text_color=C9D1D9" height="165" alt="GitHub account statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arfoxcode&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=8B5CF6&text_color=C9D1D9" height="165" alt="Most used programming languages" />
+
+  <br/>
+
+  <img src="https://streak-stats.demolab.com?user=arfoxcode&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=8B5CF6&currStreakLabel=C9D1D9" width="70%" alt="GitHub contribution streak" />
+
+  <br/>
+
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=arfoxcode&bg_color=0D1117&color=C9D1D9&line=8B5CF6&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
+
+</div>
+
+> Statistics are generated automatically from public GitHub activity. Some cards may take a moment to refresh or may be temporarily unavailable if their third-party service is down.
+
+---
+
 ## 🛠️ Technologies & Tools
 
 - **Languages:** Python, Kotlin, JavaScript, TypeScript
