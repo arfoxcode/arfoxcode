@@ -65,8 +65,8 @@ A lightweight web-based novel reading application built with Python Flask.
 
 <div align="center">
 
-  <img src="https://github-readme-stats.vercel.app/api?username=arfoxcode&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=8B5CF6&text_color=C9D1D9" height="165" alt="GitHub account statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arfoxcode&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=8B5CF6&text_color=C9D1D9" height="165" alt="Most used programming languages" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=arfoxcode&show_icons=true&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=8B5CF6&text_color=C9D1D9" height="165" alt="GitHub account statistics" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=arfoxcode&layout=compact&langs_count=8&size_weight=0.5&count_weight=0.5&hide_border=true&bg_color=0D1117&title_color=8B5CF6&text_color=C9D1D9" height="165" alt="Most used programming languages" />
 
   <br/>
 
